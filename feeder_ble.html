@@ -1,29 +1,24 @@
-<!-- feeder_ble.html -->
 <!doctype html>
 <html lang="es">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Feeder BLE - Programador de Horarios</title>
+  <title>Dispensador de alimento - LUMAGI</title>
   <style>
-    body{font-family:Inter,Arial,Helvetica,sans-serif; padding:16px; max-width:780px; margin:auto;}
+    body{font-family:Inter,Arial,Helvetica,sans-serif; padding:16px; max-width:780px; margin:auto; background: #FFF7ED}
     h1{font-size:20px;margin-bottom:4px}
-    .card{border:1px solid #ddd;border-radius:8px;padding:12px;margin-bottom:12px;background:#fafafa;}
+    .card{border:1px solid #000000;border-radius:8px;padding:12px;margin-bottom:12px;background:#e8d9d9;}
     label{display:block;margin:6px 0;font-size:14px}
     input,select,button{padding:8px;border-radius:6px;border:1px solid #ccc;font-size:14px}
     #list .item{padding:8px;border-bottom:1px solid #eee; display:flex; justify-content:space-between; align-items:center;}
-    #log{height:160px; overflow:auto; background:#111; color:#fff; padding:8px; font-family:monospace; border-radius:6px}
-    .btn{cursor:pointer;background:#1976d2;color:#fff;border:0;padding:8px 10px;border-radius:6px}
+    #log{height:160px; overflow:auto; background:#ffffff; color:#070707; padding:8px; font-family:monospace; border-radius:6px}
+    .btn{cursor:pointer;background:#8b3232;color:#ffffff;border:0;padding:8px 10px;border-radius:6px}
     .btn:disabled{opacity:0.6}
     small{color:#666}
   </style>
 </head>
 <body>
-  <h1>Comedero - Programador (BLE)</h1>
-  <p class="card">
-    Crea horarios y envíalos por <b>Bluetooth LE</b> al ESP32. También soporta <i>chunking</i> para JSON grandes.
-    Usa Chrome (Android) o Chrome/Edge en PC.
-  </p>
+  <h1>Dispensador de alimento</h1>
 
   <div class="card">
     <label>Hora
